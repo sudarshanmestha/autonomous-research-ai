@@ -1,0 +1,7 @@
+llm:
+  api_key: "your_openai_or_groq_key"
+  model: "llama-3.3-70b-versatile"  # Or equivalent
+search:
+  tavily_api_key: "tvly-your_tavily_key"  # Get free key from tavily.com
+notion:
+  api_key: "secret_your_notion_integration_token"  # Optional, for test_notion.py
